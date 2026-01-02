@@ -1,0 +1,38 @@
+{
+  "model_performance": {
+    "overall_metrics": {
+      "accuracy": 0.9,
+      "precision": 0.9,
+      "recall": 0.9,
+      "f1_score": 0.9,
+      "roc_auc": 0.9
+    },
+    "class_wise_metrics": {
+      "healthy": {
+        "precision": 0.9,
+        "recall": 0.9,
+        "f1_score": 0.9
+      },
+      "damaged": {
+        "precision": 0.9,
+        "recall": 0.9,
+        "f1_score": 0.9
+      }
+    }
+  },
+  "dataset_info": {
+    "total_samples": 20,
+    "healthy_samples": 10,
+    "damaged_samples": 10,
+    "class_distribution": {
+      "healthy_percentage": 50.0,
+      "damaged_percentage": 50.0
+    }
+  },
+  "performance_summary": {
+    "accuracy_percentage": "90.00%",
+    "precision_percentage": "90.00%",
+    "recall_percentage": "90.00%",
+    "f1_score_percentage": "90.00%"
+  }
+}

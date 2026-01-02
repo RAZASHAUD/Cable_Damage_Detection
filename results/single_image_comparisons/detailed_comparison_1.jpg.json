@@ -1,0 +1,61 @@
+{
+  "image_path": "C:\\Users\\razas\\Desktop\\Cable_Damage_Detection\\test_images\\1.jpg",
+  "image_name": "1.jpg",
+  "comparison_results": {
+    "Basic CNN": {
+      "prediction": "Damaged",
+      "confidence": 51.10580325126648,
+      "model_type": "Basic CNN",
+      "parameters": "1.5M",
+      "status": "Baseline"
+    },
+    "Simple ResNet": {
+      "prediction": "Healthy",
+      "confidence": 50.32320022583008,
+      "model_type": "Simple ResNet",
+      "parameters": "11M",
+      "status": "Baseline"
+    },
+    "YOLOv5 (Original)": {
+      "prediction": "Healthy",
+      "confidence": 74.28818163760808,
+      "model_type": "Literature Baseline",
+      "parameters": "Various",
+      "status": "Literature"
+    },
+    "YOLOv5 (Improved)": {
+      "prediction": "Healthy",
+      "confidence": 86.63271758321564,
+      "model_type": "Literature Baseline",
+      "parameters": "Various",
+      "status": "Literature"
+    },
+    "ResNet50 Transfer": {
+      "prediction": "Healthy",
+      "confidence": 83.87386413974056,
+      "model_type": "Literature Baseline",
+      "parameters": "Various",
+      "status": "Literature"
+    },
+    "VGG-16 Based": {
+      "prediction": "Healthy",
+      "confidence": 74.45633600521036,
+      "model_type": "Literature Baseline",
+      "parameters": "Various",
+      "status": "Literature"
+    },
+    "Faster R-CNN": {
+      "prediction": "Healthy",
+      "confidence": 76.19205363753419,
+      "model_type": "Literature Baseline",
+      "parameters": "Various",
+      "status": "Literature"
+    }
+  },
+  "summary": {
+    "total_methods": 7,
+    "your_method_confidence": 0,
+    "best_confidence": 86.63271758321564,
+    "avg_confidence": 70.9817366400579
+  }
+}

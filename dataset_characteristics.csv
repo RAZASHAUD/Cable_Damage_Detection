@@ -1,0 +1,11 @@
+Dataset_Characteristic,Value
+Total Images,20 images
+Healthy Cable Images,10 images (50%)
+Damaged Cable Images,10 images (50%)
+Image Resolution,224×224 pixels
+Training Split,70% (14 images)
+Validation Split,15% (3 images)
+Test Split,15% (3 images)
+Augmentation Factor,"5x (rotation, flip, brightness)"
+Class Balance,Balanced (1:1 ratio)
+Collection Source,Real-world electrical installations

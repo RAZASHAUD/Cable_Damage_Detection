@@ -1,0 +1,8 @@
+Method,Prediction,Confidence (%),Model_Type,Parameters,Status
+ResNet50 Transfer,Healthy,81.6,Literature Baseline,Various,Literature
+VGG-16 Based,Healthy,80.0,Literature Baseline,Various,Literature
+Faster R-CNN,Healthy,79.3,Literature Baseline,Various,Literature
+YOLOv5 (Improved),Healthy,78.9,Literature Baseline,Various,Literature
+YOLOv5 (Original),Healthy,73.1,Literature Baseline,Various,Literature
+Basic CNN,Damaged,53.7,Basic CNN,1.5M,Baseline
+Simple ResNet,Healthy,50.7,Simple ResNet,11M,Baseline

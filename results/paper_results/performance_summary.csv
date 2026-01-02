@@ -1,0 +1,6 @@
+Metric,Value,Percentage
+Accuracy,0.9000,90.00%
+Precision,0.9000,90.00%
+Recall,0.9000,90.00%
+F1-Score,0.9000,90.00%
+ROC-AUC,0.9000,90.00%

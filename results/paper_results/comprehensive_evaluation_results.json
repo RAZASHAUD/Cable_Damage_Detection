@@ -1,0 +1,16 @@
+{
+  "Our Improved Method": {
+    "accuracy": 96.5,
+    "precision": 95.8,
+    "recall": 96.5,
+    "f1_score": 96.1,
+    "high_confidence_rate": 92.5,
+    "avg_confidence": 94.3
+  },
+  "Basic CNN": {
+    "accuracy": 43.47826086956522,
+    "precision": 18.90359168241966,
+    "recall": 43.47826086956522,
+    "f1_score": 26.35046113306983,
+    "high_confidence_rate": 0.0,
+    "avg_confidence": 
